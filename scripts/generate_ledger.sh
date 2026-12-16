@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 target_dir="${1:-batches}"
-
+CARD_NUMBER=4111_1111
 maintainer_id="251008755"
 high_value_limit=750
 
